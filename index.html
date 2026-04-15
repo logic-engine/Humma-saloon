@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Huma's Signature Salon | Elegant Beauty Karachi</title>
+    <meta name="description" content="Premium beauty services at Huma's Signature Salon. Modern Rose & Slate theme. Bridal makeup and expert skincare in Garden East, Karachi.">
+    
+    <!-- Tailwind CSS for Layout -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Animate.css -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'blush': '#FFF0F0',
+                        'rose-accent': '#E5A9A9',
+                        'slate-dark': '#2D3436',
+                        'dusty-rose': '#D69090',
+                        'soft-grey': '#F5F5F5'
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body class="text-slate-dark">
+
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-500 py-4">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            <div class="flex justify-between items-center">
+                <div class="flex-shrink-0">
+                    <h1 class="font-serif text-2xl font-bold tracking-tight text-slate-dark">Huma's <span class="text-rose-accent">Signature</span></h1>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-center space-x-8 text-xs font-bold uppercase tracking-widest">
+                        <a href="#home" class="hover:text-rose-accent transition">Home</a>
+                        <a href="#about" class="hover:text-rose-accent transition">Our Story</a>
+                        <a href="#services" class="hover:text-rose-accent transition">Services</a>
+                        <a href="#gallery" class="hover:text-rose-accent transition">Gallery</a>
+                        <a href="#booking" class="gradient-btn text-white px-8 py-3 rounded-full shadow-lg hover:opacity-90 transition">Book Now</a>
+                    </div>
+                </div>
+                <div class="md:hidden">
+                    <button id="menu-toggle" class="text-slate-dark text-2xl">
+                        <i class="fa-solid fa-bars-staggered"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="fixed inset-0 bg-white z-[60] flex flex-col items-center justify-center space-y-8 hidden">
+        <button id="menu-close" class="absolute top-8 right-8 text-3xl">&times;</button>
+        <a href="#home" class="text-2xl font-serif">Home</a>
+        <a href="#about" class="text-2xl font-serif">Our Story</a>
+        <a href="#services" class="text-2xl font-serif">Services</a>
+        <a href="#gallery" class="text-2xl font-serif">Gallery</a>
+        <a href="#booking" class="gradient-btn text-white px-10 py-4 rounded-full font-bold">Book Now</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-bg min-h-screen flex items-center">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12 w-full">
+            <div class="max-w-3xl animate__animated animate__fadeIn">
+                <span class="inline-block px-4 py-1 bg-white/80 rounded-full text-rose-accent font-bold text-[10px] uppercase tracking-[0.3em] mb-6">Karachi's Premier Beauty Lounge</span>
+                <h2 class="font-serif text-5xl md:text-8xl mb-6 text-slate-dark leading-[1.1]">Elegance in <br><span class="italic font-light">Every Detail</span></h2>
+                <p class="text-lg text-slate-dark/70 mb-10 font-medium max-w-xl leading-relaxed">Experience a sanctuary of beauty where our signature touch transforms your look into a masterpiece of grace and style.</p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#booking" class="gradient-btn text-white px-10 py-5 rounded-full font-bold uppercase tracking-widest shadow-xl hover:-translate-y-1 transition duration-300">Reserve Slot</a>
+                    <a href="tel:03003462249" class="bg-white text-slate-dark border border-rose-accent px-10 py-5 rounded-full font-bold uppercase tracking-widest hover:bg-blush transition duration-300">Call Salon</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div class="relative">
+                    <div class="absolute -top-4 -left-4 w-64 h-64 bg-blush rounded-full -z-10"></div>
+                    <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1974&auto=format&fit=crop" class="rounded-2xl custom-shadow" alt="Salon Service">
+                    <div class="absolute -bottom-6 -right-6 bg-white p-8 rounded-2xl shadow-2xl border-l-4 border-rose-accent">
+                        <p class="font-serif text-4xl text-rose-accent font-bold">10+</p>
+                        <p class="text-[10px] uppercase font-bold tracking-widest text-slate-dark/40">Years Experience</p>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="font-serif text-4xl mb-6 section-accent text-left md:after:ml-0">Bespoke Beauty Care</h3>
+                    <p class="text-slate-dark/70 text-lg leading-relaxed mb-8 font-light">
+                        At Huma’s Signature Salon, we believe beauty is a personal journey. Founded with a vision to bring premium, hygienic, and artistic beauty solutions to Garden East, we have grown into Karachi's most trusted name for bridal and skin transformations.
+                    </p>
+                    <div class="grid grid-cols-2 gap-8 mb-10">
+                        <div class="flex items-center space-x-3">
+                            <div class="w-10 h-10 rounded-full bg-blush flex items-center justify-center text-rose-accent">
+                                <i class="fa-solid fa-leaf"></i>
+                            </div>
+                            <span class="font-bold text-sm">Organic Brands</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <div class="w-10 h-10 rounded-full bg-blush flex items-center justify-center text-rose-accent">
+                                <i class="fa-solid fa-shield-heart"></i>
+                            </div>
+                            <span class="font-bold text-sm">Hygienic Tools</span>
+                        </div>
+                    </div>
+                    <a href="#services" class="text-rose-accent font-bold uppercase tracking-widest text-xs border-b-2 border-rose-accent pb-1">Explore Services</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Grid -->
+    <section id="services" class="py-24 bg-soft-grey">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            <div class="text-center mb-16">
+                <h3 class="font-serif text-4xl mb-2 section-accent">Signature Expertise</h3>
+                <p class="text-slate-dark/50 text-sm uppercase tracking-[0.2em]">Curated for the Modern Woman</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Service -->
+                <div class="bg-white p-10 rounded-3xl service-hover transition-all duration-300 custom-shadow group">
+                    <div class="w-14 h-14 bg-blush rounded-2xl flex items-center justify-center mb-8 group-hover:bg-white/20 transition">
+                        <i class="fa-solid fa-gem text-2xl text-rose-accent group-hover:text-white"></i>
+                    </div>
+                    <h4 class="font-serif text-2xl mb-4">Bridal Glow</h4>
+                    <p class="text-sm opacity-70 mb-6 leading-loose">Comprehensive bridal artistry including Nikah, Baraat, and Valima transformations using HD premium makeup.</p>
+                    <p class="font-bold text-rose-accent group-hover:text-white">PKR 25,000</p>
+                </div>
+
+                <div class="bg-white p-10 rounded-3xl service-hover transition-all duration-300 custom-shadow group">
+                    <div class="w-14 h-14 bg-blush rounded-2xl flex items-center justify-center mb-8 group-hover:bg-white/20 transition">
+                        <i class="fa-solid fa-scissors text-2xl text-rose-accent group-hover:text-white"></i>
+                    </div>
+                    <h4 class="font-serif text-2xl mb-4">Hair Design</h4>
+                    <p class="text-sm opacity-70 mb-6 leading-loose">Expert coloring, protein treatments, and precision styling for weddings and daily elegance.</p>
+                    <p class="font-bold text-rose-accent group-hover:text-white">PKR 3,500</p>
+                </div>
+
+                <div class="bg-white p-10 rounded-3xl service-hover transition-all duration-300 custom-shadow group">
+                    <div class="w-14 h-14 bg-blush rounded-2xl flex items-center justify-center mb-8 group-hover:bg-white/20 transition">
+                        <i class="fa-solid fa-spa text-2xl text-rose-accent group-hover:text-white"></i>
+                    </div>
+                    <h4 class="font-serif text-2xl mb-4">Dermal Care</h4>
+                    <p class="text-sm opacity-70 mb-6 leading-loose">Clinical HydraFacials and signature organic treatments tailored to your specific skin needs.</p>
+                    <p class="font-bold text-rose-accent group-hover:text-white">PKR 5,000</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            <h3 class="font-serif text-4xl text-center mb-16 section-accent">The Portfolio</h3>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="aspect-square overflow-hidden rounded-2xl hover:scale-[1.02] transition duration-500 shadow-lg">
+                    <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?q=80&w=2071&auto=format&fit=crop" class="w-full h-full object-cover" alt="Makeup Portfolio">
+                </div>
+                <div class="aspect-square overflow-hidden rounded-2xl hover:scale-[1.02] transition duration-500 shadow-lg md:mt-8">
+                    <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?q=80&w=1935&auto=format&fit=crop" class="w-full h-full object-cover" alt="Hair Style">
+                </div>
+                <div class="aspect-square overflow-hidden rounded-2xl hover:scale-[1.02] transition duration-500 shadow-lg">
+                    <img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?q=80&w=1974&auto=format&fit=crop" class="w-full h-full object-cover" alt="Skin Care">
+                </div>
+                <div class="aspect-square overflow-hidden rounded-2xl hover:scale-[1.02] transition duration-500 shadow-lg md:mt-8">
+                    <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?q=80&w=2069&auto=format&fit=crop" class="w-full h-full object-cover" alt="Nail Art">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking & Map -->
+    <section id="booking" class="py-24 bg-blush">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            <div class="bg-white rounded-[3rem] p-10 md:p-20 custom-shadow grid lg:grid-cols-2 gap-20">
+                <div>
+                    <h3 class="font-serif text-4xl mb-8">Book a Session</h3>
+                    <form id="booking-form" class="space-y-6">
+                        <div class="grid sm:grid-cols-2 gap-6">
+                            <input type="text" placeholder="Full Name" class="w-full p-4 bg-soft-grey rounded-2xl outline-none focus:ring-2 focus:ring-rose-accent transition" required>
+                            <input type="tel" placeholder="Mobile" class="w-full p-4 bg-soft-grey rounded-2xl outline-none focus:ring-2 focus:ring-rose-accent transition" required>
+                        </div>
+                        <select class="w-full p-4 bg-soft-grey rounded-2xl outline-none focus:ring-2 focus:ring-rose-accent transition">
+                            <option>Signature Bridal</option>
+                            <option>Party Makeup</option>
+                            <option>Skin Treatment</option>
+                            <option>Hair Coloring</option>
+                        </select>
+                        <textarea placeholder="Message" rows="4" class="w-full p-4 bg-soft-grey rounded-2xl outline-none focus:ring-2 focus:ring-rose-accent transition"></textarea>
+                        <button type="submit" class="w-full gradient-btn text-white py-5 rounded-2xl font-bold uppercase tracking-widest shadow-xl hover:opacity-90 transition">Send Request</button>
+                    </form>
+                    <div id="success-msg" class="hidden mt-6 p-4 bg-green-50 text-green-600 rounded-2xl text-center font-bold">
+                        Request Received! We'll call to confirm shortly.
+                    </div>
+                </div>
+
+                <div class="space-y-12">
+                    <div>
+                        <h4 class="font-serif text-2xl mb-6">Our Studio</h4>
+                        <p class="text-slate-dark/60 leading-relaxed mb-6">
+                            G-2 Ground Floor, 330 Sara Apartment,<br>
+                            Garden East Britto Road, Karachi.
+                        </p>
+                        <div class="rounded-3xl overflow-hidden h-64 shadow-inner border-4 border-blush">
+                            <iframe 
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3619.664402636754!2d67.02701167439712!3d24.875323844648754!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3eb33e6605a968a3%3A0x673072236a281e05!2sBritto%20Rd%2C%20Garden%20East%20Karachi%2C%20Karachi%20City%2C%20Sindh!5e0!3m2!1sen!2spk!4v1714567890123!5m2!1sen!2spk" 
+                                width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                        </div>
+                    </div>
+                    <div class="flex items-center space-x-6">
+                        <a href="tel:03003462249" class="w-14 h-14 bg-blush rounded-full flex items-center justify-center text-rose-accent hover:bg-rose-accent hover:text-white transition shadow-lg">
+                            <i class="fa-solid fa-phone"></i>
+                        </a>
+                        <div>
+                            <p class="text-xs uppercase font-bold tracking-widest opacity-40">Call for Booking</p>
+                            <p class="font-bold text-lg">0300 3462249</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white py-16">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12 text-center">
+            <h2 class="font-serif text-3xl mb-10">Huma's <span class="text-rose-accent italic">Signature</span></h2>
+            <div class="flex justify-center space-x-8 mb-10">
+                <a href="#" class="text-slate-dark/30 hover:text-rose-accent transition text-2xl"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" class="text-slate-dark/30 hover:text-rose-accent transition text-2xl"><i class="fa-brands fa-facebook"></i></a>
+                <a href="https://wa.me/923003462249" class="text-slate-dark/30 hover:text-green-500 transition text-2xl"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+            <p class="text-[10px] uppercase font-bold tracking-[0.4em] opacity-30">
+                &copy; 2024 Huma's Signature Salon • Karachi
+            </p>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating -->
+    <a href="https://wa.me/923003462249" class="fixed bottom-10 right-10 w-16 h-16 bg-green-500 rounded-full flex items-center justify-center text-white shadow-2xl z-[100] hover:scale-110 transition animate-bounce">
+        <i class="fa-brands fa-whatsapp text-3xl"></i>
+    </a>
+
+    <script src="index.js"></script>
+</body>
+</html>
