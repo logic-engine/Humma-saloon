@@ -1,0 +1,41 @@
+       html { scroll-behavior: smooth; }
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #ffffff; }
+        
+        .hero-bg {
+            background: linear-gradient(rgba(255, 240, 240, 0.8), rgba(255, 240, 240, 0.6)), url('https://images.unsplash.com/photo-1522337660859-02fbefca4702?q=80&w=1969&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .nav-active {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid #E5A9A9;
+        }
+
+        .service-hover:hover {
+            background-color: #E5A9A9;
+            color: white;
+            transform: translateY(-5px);
+        }
+
+        .section-accent::after {
+            content: '';
+            display: block;
+            width: 50px;
+            height: 3px;
+            background: #E5A9A9;
+            margin: 1rem auto;
+        }
+
+        .custom-shadow {
+            box-shadow: 0 10px 30px -10px rgba(229, 169, 169, 0.3);
+        }
+
+        .gradient-btn {
+            background: linear-gradient(135deg, #E5A9A9 0%, #D69090 100%);
+        }
+
+        .border-rose {
+            border-color: #E5A9A9;
+        }
